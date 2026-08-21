@@ -1,6 +1,6 @@
 # Sg_User_Data_Update_Tool
 
-# ShotGrid User Update Daemon
+# ShotGrid User Update Deamon
 
 A Python-based daemon that automatically updates ShotGrid user information in a local JSON file.
 
